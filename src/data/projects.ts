@@ -31,12 +31,11 @@ export const projects: Project[] = [
     title: 'DevDeck',
     category: { en: 'Desktop · Developer tools', es: 'Escritorio · Herramientas para devs' },
     description: {
-      en: 'Lightweight desktop companion for developers juggling many repos and git worktrees. Four tools in one sidebar: worktree status with one-click open or remove, listening ports mapped to processes and worktrees, a streaming JSON viewer for files of hundreds of MB, and a Hidden Costs scan for forgotten worktrees and regenerable folders. Every cleanup asks first. Tauri 2, Rust and Svelte, with EN/ES UI.',
-      es: 'Compañero de escritorio ligero para devs que manejan muchos repos y git worktrees. Cuatro herramientas en una barra lateral: estado de worktrees con abrir o eliminar en un clic, puertos en escucha ligados a procesos y worktrees, visor JSON en streaming para archivos de cientos de MB y un escaneo de costos ocultos con worktrees olvidados y carpetas regenerables. Toda limpieza pide confirmación. Tauri 2, Rust y Svelte, con interfaz EN/ES.',
+      en: 'Lightweight desktop companion for developers juggling many repos and git worktrees. Four tools in one sidebar: worktree status with one-click open or remove, listening ports mapped to processes and worktrees, a streaming JSON viewer for files of hundreds of MB, and a Hidden Costs scan for forgotten worktrees and regenerable folders. Every cleanup asks first. Tauri 2, Rust and Svelte, with EN/ES UI. v0.1.0 is out for Windows (MSI or setup.exe installer).',
+      es: 'Compañero de escritorio ligero para devs que manejan muchos repos y git worktrees. Cuatro herramientas en una barra lateral: estado de worktrees con abrir o eliminar en un clic, puertos en escucha ligados a procesos y worktrees, visor JSON en streaming para archivos de cientos de MB y un escaneo de costos ocultos con worktrees olvidados y carpetas regenerables. Toda limpieza pide confirmación. Tauri 2, Rust y Svelte, con interfaz EN/ES. Ya disponible la v0.1.0 para Windows (instalador MSI o setup.exe).',
     },
     stack: ['Tauri 2', 'Rust', 'Svelte', 'TypeScript'],
     githubUrl: 'https://github.com/frxncismor/devdeck',
-    wip: true,
   },
   {
     id: 'nox-coffee',
